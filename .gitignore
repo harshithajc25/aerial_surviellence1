@@ -1,0 +1,18 @@
+﻿# Virtual environments
+.venv/
+.venv310/
+venv/
+tf_gpu_env/
+tfenv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
