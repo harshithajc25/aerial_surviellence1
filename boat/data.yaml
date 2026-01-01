@@ -1,0 +1,5 @@
+train: C:/Users/harsh/OneDrive/Documents/miniproject/boat/boat_dataset_split/images/train
+val: C:/Users/harsh/OneDrive/Documents/miniproject/boat/boat_dataset_split/images/val
+
+nc: 1
+names: ['boat']
